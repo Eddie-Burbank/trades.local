@@ -16,7 +16,7 @@ Trades.Local is designed to facilitate local mutual aid and direct barter betwee
 ## Deploying Your Own Hub
 You can run this on any machine that supports Node.js. 
 
-1. Clone this repository: `git clone https://github.com/YOUR_USERNAME/trades-local.git`
+1. Clone this repository: `git clone https://github.com/Eddie-Burbank/trades-local.git`
 2. Enter the directory: `cd trades-local`
 3. Install dependencies: `npm install express ws`
 4. Start the server: `node server.js`
@@ -25,5 +25,3 @@ To expose this to the internet without opening router ports, we highly recommend
 
 ## License
 MIT License. Copy it, fork it, change it. Build your local commons.
-
-*Co-created by Edward Burbank and Gemini.*
